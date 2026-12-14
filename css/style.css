@@ -1,0 +1,707 @@
+body {
+  margin: 0;
+  color: #333333;
+  font-family: "Exo", sans-serif;
+}
+a,
+span {
+  display: inline-block;
+}
+a {
+  text-decoration: none;
+  color: #333333;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.clear {
+  clear: both;
+}
+.container {
+  width: 90%;
+  margin: auto;
+}
+.nav-bar {
+  background-color: #f5f5f5;
+  padding-block: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  position: fixed;
+  width: 100%;
+  z-index: 999;
+}
+.nav-logo {
+  float: left;
+  padding-top: 5px;
+}
+.nav-logo .logo,
+.footer .logo {
+  width: 40px;
+  height: 40px;
+  background-color: blueviolet;
+  color: white;
+  display: inline-block;
+  border-radius: 10px;
+}
+.nav-logo .logo i,
+.footer .logo i {
+  font-size: 20px;
+  padding-top: 10px;
+  padding-left: 7px;
+  text-align: center;
+}
+.nav-logo span,
+.footer .footer-left span {
+  font-size: 25px;
+  font-weight: bold;
+}
+.nav-links {
+  float: right;
+}
+.nav-links ul li {
+  float: left;
+  margin-left: 20px;
+}
+.nav-links ul li a:hover {
+  color: blueviolet;
+  border-bottom: 2px solid blueviolet;
+}
+.nav-links ul li a.active {
+  color: blueviolet;
+  border-bottom: 2px solid blueviolet;
+}
+.hero-section {
+  padding-block: 155px 80px;
+}
+
+.hero-image {
+  width: 50%;
+  float: left;
+  position: relative;
+}
+.hero-image .h-image {
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+.hero-image img {
+  width: 100%;
+}
+.hero-content {
+  width: 45%;
+  float: right;
+}
+.hero-image span {
+  background-color: blueviolet;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: bold;
+  position: absolute;
+  top: 50px;
+  left: 50px;
+}
+
+.hero-content .tags span {
+  padding: 5px 30px;
+  background-color: blueviolet;
+  color: white;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-block: 3px;
+}
+h1 {
+  font-size: 50px;
+}
+.main-content span {
+  color: blueviolet;
+}
+.main-content p {
+  font-size: 20px;
+}
+.prices .current-price {
+  font-weight: bold;
+  font-size: 30px;
+}
+.prices .original-price {
+  font-size: 20px;
+  text-decoration: line-through;
+  font-weight: 400px;
+}
+.prices .save-price {
+  font-size: 17px;
+  font-weight: bold;
+  color: OKLCH(0.577 0.245 27.325);
+  background: oklch(93.6% 0.032 17.717);
+  border-radius: 10px;
+}
+.button-container button {
+  width: 100%;
+  border: none;
+  border-radius: 50px;
+  padding: 20px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  display: block;
+}
+.button-container .add-to-cart {
+  background-color: blueviolet;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.button-container button:hover {
+  transform: scale(1.05);
+}
+
+/*########################################################*/
+
+.Customers-title,
+.product .title {
+  text-align: center;
+}
+.Customers-title span,
+.product .title span {
+  color: blueviolet;
+}
+.Customers-title h2,
+.product .title h2 {
+  font-size: 40px;
+}
+.Customers-title p,
+.product .title p {
+  font-size: 25px;
+}
+.Customers-section .Customers-content .Customers-rate {
+  float: left;
+  width: 33%;
+  border-radius: 20px;
+  border: 1px solid #e0e0e0;
+  padding: 40px 20px;
+  text-align: center;
+  position: sticky;
+  top: 75.67px;
+}
+.Customers-content .Customers-rate .last-rate .spane {
+  font-size: 60px;
+  font-weight: bold;
+}
+.Customers-content .Customers-rate .last-rate .icon-starts {
+  font-size: 25px;
+  color: oklch(79.5% 0.184 86.047);
+}
+
+.Customers-section .Customers-content .Customers-comment {
+  float: right;
+  width: 60%;
+}
+.stars-rate {
+  margin-block: 40px;
+}
+
+.stars-rate .out {
+  display: inline-block;
+  width: 70%;
+  background-color: #e0e0e0;
+  border-radius: 25px;
+  height: 12px;
+  margin-inline: 10px;
+}
+
+.stars-rate .in {
+  background-color: oklch(79.5% 0.184 86.047);
+  height: 100%;
+  border-radius: 25px;
+}
+
+.w5 {
+  width: 78%;
+}
+.w4 {
+  width: 15%;
+}
+.w3 {
+  width: 5%;
+}
+.w2 {
+  width: 1.5%;
+}
+.w1 {
+  width: 0.5%;
+}
+.info {
+  text-align: start;
+}
+.data {
+  margin-bottom: 15px;
+}
+
+.q-rate {
+  border-top: 1px #e0e0e0 solid;
+  padding-top: 30px;
+}
+
+.q-rate .left {
+  float: left;
+  width: 45%;
+}
+.q-rate :right {
+  float: right;
+  width: 45%;
+}
+
+.q-rate .left span {
+  font-weight: bold;
+  font-size: 30px;
+}
+.q-rate .right span {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.q-rate .left p {
+  font-weight: 20px;
+}
+.q-rate :right p {
+  font-weight: 20px;
+}
+
+.Customers-comment .post {
+  border: 1px #e0e0e0 solid;
+  border-radius: 10px;
+  padding: 20px 40px;
+  margin-bottom: 20px;
+}
+.info-customer img {
+  border-radius: 50px;
+  border: 2px solid #e0e0e0;
+  width: 10%;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+.info-customer img,
+.data-customer {
+  float: left;
+}
+.time {
+  float: right;
+}
+.time h4 {
+  margin-bottom: 0px;
+  background-color: rgb(195, 190, 199);
+  color: blueviolet;
+  border-radius: 200px;
+  padding: 5px;
+  font-size: 15px;
+}
+.data-customer h3 {
+  margin-bottom: 0px;
+}
+.data-customer .starts1 {
+  color: oklch(79.5% 0.184 86.047);
+}
+.time span {
+  margin-left: 30px;
+}
+.Customers-comment button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #f5f5f5;
+  background-color: blueviolet;
+  display: block;
+  margin: auto;
+  cursor: pointer;
+}
+.Customers-comment button:hover {
+  border: 2px solid blueviolet;
+  color: blueviolet;
+  background-color: #f5f5f5;
+}
+.Customers-section {
+  padding-block: 30px;
+}
+
+/*########################################################*/
+.product .View {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 50px;
+  font-size: 20px;
+  font-weight: 500;
+  display: block;
+  margin: 25px auto;
+  cursor: pointer;
+  border: 2px solid blueviolet;
+  color: blueviolet;
+  background-color: #f5f5f5;
+}
+.product .View:hover {
+  color: #f5f5f5;
+  background-color: blueviolet;
+}
+
+.product ,.Key-Features {
+  background-color: oklch(96.9% 0.016 293.756);
+  padding-block: 30px;
+}
+.main-cardss .card {
+  background-color: #fff;
+  border: 1px solid oklch(92.8% 0.006 264.531);
+  width: 19%;
+  border-radius: 20px;
+  padding: 25px;
+  float: left;
+  margin-left: 15px;
+}
+
+.main-cardss .card img {
+  width: 100%;
+  border-radius: 20px;
+}
+.main-cardss .card img:hover {
+  scale: calc(1.05);
+}
+.main-cardss .card .img-p {
+  position: relative;
+}
+.main-cardss .card .img-p span {
+  padding: 5px;
+  color: white;
+
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  border-radius: 20px;
+}
+.last-c span {
+  float: left;
+  font-weight: 800;
+  font-size: 25px;
+}
+.last-c button {
+  float: right;
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #f5f5f5;
+  background-color: oklch(60.6% 0.25 292.717);
+  cursor: pointer;
+}
+.b1 {
+  background-color: oklch(70.4% 0.14 182.503);
+}
+.b2 {
+  background-color: oklch(72.3% 0.219 149.579);
+}
+.b3 {
+  background-color: oklch(71.5% 0.143 215.221);
+}
+.b4 {
+  background-color: oklch(70.5% 0.213 47.604);
+}
+/*########################################################*/
+.footer {
+  background-color: oklch(21% 0.034 264.665);
+  color: white;
+  padding-top:60px ;
+}
+.m-footer{
+    border-bottom: 1px solid oklch(80.152% 0.00009 271.152);;
+}
+.l-footer{
+    padding-top:30px ;
+}
+.footer-left {
+  float: left;
+  width: 30%;
+}
+.footer-right {
+  float: right;
+  width: 60%;
+}
+.footer-right .data-footer {
+  float: left;
+  width: 30%;
+}
+.footer-left p {
+  line-height: 30px;
+}
+.so-links li {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  border-radius: 6px;
+  display: inline-block;
+  margin-right: 10px;
+  background-color: oklch(70.7% 0.022 261.325);
+}
+.so-links i {
+  padding-top: 6px;
+  font-size: 25px;
+}
+.fac:hover {
+  background-color: oklch(58.8% 0.158 241.966);
+}
+.tw:hover {
+  background-color: oklch(60.9% 0.126 221.723);
+}
+.so-links li.you:hover {
+  background-color: oklch(55.3% 0.195 38.402);
+}
+li.ins:hover {
+  background-color: oklch(67.461% 0.07801 75.138);
+}
+
+.data-footer li {
+  margin-bottom: 20px;
+  color: #828282;
+}
+.data-footer li:hover {
+  color: white;
+}
+
+.l-footer p {
+  float: left;
+}
+.l-footer .pay-img {
+  float: right;
+}
+.pay-img .A {
+  width: 60px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: white;
+  margin-left: 10px;
+  padding: 12px 12px 0px 12px;
+}
+.pay-img .visa {
+  width: 60px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: white;
+  margin-left: 10px;
+  padding: 12px 12px 3px 12px;
+}
+.pay-img img {
+  width: 100%;
+}
+
+
+
+
+
+/*########################################################*/
+.main-card-Key .cardk {
+   background-color: white;
+  width: 25%;
+  float: left;
+  margin:  9px;
+  padding: 40px;
+  border-radius: 30px;
+  border: 1px solid #eeeeee;
+
+}
+.main-card-Key .cardk:hover {
+scale: calc(1.05);
+}
+.top-card .logo{
+    background-color: oklch(94.3% .029 294.588);
+    color:oklch(60.6% .25 292.717);
+    width: 45px;
+   
+    font-size: 25px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 7px;
+    text-align: center;
+}
+.top-card span{
+    color :oklch(60.6% .25 292.717);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+.top-card h3{
+font-size: 25px;
+font-weight: bold;
+}
+.top-card p{
+    font-size: 20px;
+     line-height: 1.7;
+}
+.cardk .l-card {
+     border-top: 1px solid #eeeeee;
+}
+.cardk .l-card span{
+ display: block;
+  color: #705095;
+  font-size: 38px;
+  font-weight: bold;
+  margin-block: 12px;
+}
+
+
+.top-card .logo5{
+    background-color:oklch(93.6% .032 17.717);
+    color: oklch(57.7% .245 27.325);
+    width: 45px;
+   
+    font-size: 25px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 7px;
+    text-align: center;
+}
+.top-card .span5{
+    color : oklch(57.7% .245 27.325);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+
+
+
+
+
+.top-card .logo4{
+    background-color:oklch(95.1% .026 236.824);
+    color:oklch(50% .134 242.749);
+    width: 45px;
+   
+    font-size: 25px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 7px;
+    text-align: center;
+}
+.top-card .span4{
+    color :oklch(50% .134 242.749);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+
+
+
+
+.top-card .logo3{
+    background-color:oklch(95.4% .038 75.164);
+    color:oklch(70.5% .213 47.604);
+    width: 45px;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 7px;
+    text-align: center;
+}
+.top-card .span3{
+    color :oklch(70.5% .213 47.604);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+
+
+.top-card .logo2{
+    background-color:oklch(95% .052 163.051);
+    color: oklch(59.6% .145 163.225);
+    width: 45px;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 7px;
+    text-align: center;
+}
+.top-card .span2{
+    color : oklch(59.6% .145 163.225);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+
+
+
+
+.top-card .logo1{
+    background-color: oklch(95.6% .045 203.388);
+    color:oklch(70.4% .14 182.503);
+    width: 45px;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 7px;
+    text-align: center;
+}
+.top-card .span2{
+    color :oklch(70.4% .14 182.503);
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+
+
+
+.banner {
+  background-color: #801cff;
+  margin: 20px;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.banner-content {
+  float: left;
+}
+
+.small-title {
+  color: #e5caff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 35px;
+  margin: 10px 0;
+}
+
+.banner p {
+  color: #f0ddff;
+  font-size: 20px;
+  margin: 0;
+}
+
+.banner-button {
+  float: right;
+  margin-top: 30px;
+}
+
+.banner-button a {
+  
+  background-color: white;
+  color: #7512c9;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 25px 40px;
+  border-radius: 40px;
+}
