@@ -502,16 +502,19 @@ li.ins:hover {
 /*########################################################*/
 .main-card-Key {
   width: 100%;
-  overflow: hidden;
 }
 
 .main-card-Key .cardk {
-  width: 31.333%;
+  width: 25%;
+  float: left;
   margin: 1%;
   padding: 35px;
   box-sizing: border-box;
-  float: left;
+   background-color: white;
+    border: 1px solid #eeeeee;
 }
+
+
 .main-card-Key .cardk:hover {
 scale: calc(1.05);
 }
