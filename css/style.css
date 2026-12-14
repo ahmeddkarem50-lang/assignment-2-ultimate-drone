@@ -500,15 +500,17 @@ li.ins:hover {
 
 
 /*########################################################*/
+.main-card-Key {
+  width: 100%;
+  overflow: hidden;
+}
+
 .main-card-Key .cardk {
-   background-color: white;
-  width: 20%;
-  float: left;
-  margin:  9px;
+  width: 31.333%;
+  margin: 1%;
   padding: 35px;
-  border-radius: 30px;
-  border: 1px solid #eeeeee;
- box-sizing: border-box;
+  box-sizing: border-box;
+  float: left;
 }
 .main-card-Key .cardk:hover {
 scale: calc(1.05);
